@@ -27,7 +27,7 @@ HTML/CSS/JS を組み合わせることで、リンク先のプレビュー機�
     var ua   = new UserAgent();
     var spec = new Spec(ua);
 
-    if (spec.FORCE_TOUCH) {
+    if (spec.FORCE_CLICK) {
         new ForceClick().disable();
     }
     ```
@@ -41,7 +41,7 @@ var ua    = new UserAgent();
 var spec  = new Spec(ua);
 var forceClick = null;
 
-if (spec.FORCE_TOUCH) {
+if (spec.FORCE_CLICK) {
     ForceClick.VERBOSE = true;
 
     forceClick = new ForceClick(function(event,   // @arg Event - Event Object

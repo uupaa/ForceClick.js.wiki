@@ -1,5 +1,11 @@
 ForceClick.js は、iPhone 6s で `<a href="...">` を強くクリックした時に発生するリンク先のプレビュー機能を無効化します。
 
+## Demo
+
+iPhone 6s で [demo](http://uupaa.github.io/Examples/demo/ForceClick.js/test/index.html) にアクセスし、上段のリンクを軽くタッチ, 長くタッチ, 強くタッチしたあとに、下段のリンクを同じように操作してみてください。
+
+![](https://gyazo.com/60b9436fa936220f64b165773159f1eb.png)
+
 ## 使い方
 
 HTML/CSS/JS を組み合わせることで、リンク先のプレビュー機能を無効化します。

@@ -2,7 +2,7 @@ ForceClick.js は、iPhone 6s で `<a href="...">` を強くクリックした�
 
 ## Demo
 
-iPhone 6s で [demo](http://uupaa.github.io/Examples/demo/ForceClick.js/test/index.html) にアクセスし、上段のリンクを軽くタッチ, 長くタッチ, 強くタッチしたあとに、下段のリンクを同じように操作してみてください。
+iPhone 6s で [demo](http://uupaa.github.io/Examples/demo/ForceClick.js/test/index.html) にアクセスし、上段のリンクを軽くタッチ, 長くタッチ, 強くタッチしたあとに、下段のリンクを同じように操作してみてください。下段ではそれらの操作が機能しないようになっています。
 
 ![](https://gyazo.com/60b9436fa936220f64b165773159f1eb.png)
 

@@ -10,9 +10,9 @@ iPhone 6s で [demo](http://uupaa.github.io/Examples/demo/ForceClick.js/test/ind
 
 HTML/CSS/JS を組み合わせることで、リンク先のプレビュー機能を無効化します。
 
-1. ForceClick.js を適用したい HTML に `class="disable-force-click"` を設定し `<a href="..." class="disable-force-click">` とします
+1. ForceClick.js を適用したい リンクに `class="disable-force-click"` を設定し `<a href="..." class="disable-force-click">` とします
 
-2. `.disable-force-click` を CSS に追加します。以下を参考にしてください
+2. 次に `.disable-force-click` を CSS に追加します。以下を参考にしてください
 
     ```css
     a[href] {
@@ -27,7 +27,7 @@ HTML/CSS/JS を組み合わせることで、リンク先のプレビュー機�
     }
     ```
 
-3. js を追加します
+3. 最後に js を追加します
 
     ```js
     var ua   = new UserAgent();

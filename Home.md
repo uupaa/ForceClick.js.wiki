@@ -10,13 +10,20 @@ iPhone 6s で [demo](http://uupaa.github.io/Examples/demo/ForceClick.js/test/ind
 
 HTML/CSS/JS を組み合わせることで、リンク先のプレビュー機能を無効化します。
 
-1. ForceClick.js を適用したい リンクに `class="disable-force-click"` を設定し `<a href="..." class="disable-force-click">` とします
+1. ForceClick.js を適用したい リンクに `class="disable-force-click"` を追加します
+
+    ```html
+    <!--
+    <a href="http://example.com/">go to example.com</a>
+    -->
+    <a href="http://example.com/" class="disable-force-click">go to example.com</a>
+    ```
 
 2. 次に `.disable-force-click` を CSS に追加します。以下を参考にしてください
 
     ```css
     a[href] {
-      font-size: 20pt;
+      font-size: 20pt; /* ここはお好みで */
     }
     .disable-force-click {
       color: blue;
@@ -43,20 +50,20 @@ HTML/CSS/JS を組み合わせることで、リンク先のプレビュー機�
 以下はデバッグ用のコードです。force の値が 0.4 以下なら背景色を青に、0.4より大きければ黄色にします。
 
 ```js
-var ua    = new UserAgent();
-var spec  = new Spec(ua);
+var ua   = new UserAgent();
+var spec = new Spec(ua);
 var forceClick = null;
 
 if (spec.FORCE_CLICK) {
     ForceClick.VERBOSE = true;
 
     forceClick = new ForceClick(function(event,   // @arg Event - Event Object
-                                         href,    // @arg URLString - href value
+                                         href,    // @arg URLString - anchor href value. <a href="...">
                                          force) { // @arg Number - force touch value. 0.0 - 1.0
-        if (force <= 0.4) {
-            document.body.style.cssText = "background-color: blue";
+        if (force <= 0.4) { // threshold value
+            document.body.style.cssText = "background-color: blue";   // 弱いクリック
         } else {
-            document.body.style.cssText = "background-color: yellow";
+            document.body.style.cssText = "background-color: yellow"; // 強いクリック
         }
         // reset bg-color
         setTimeout(function() {
